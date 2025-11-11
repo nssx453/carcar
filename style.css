@@ -1,0 +1,103 @@
+/* div{
+width: 100px;
+height: 100px;
+background-color: aqua;
+animation:anim;
+animation-duration: 3s;
+animation-iteration-count: infinite;
+animation-timing-function: ease-out;
+}
+@keyframes anim{
+100%{
+background-color: chocolate;
+border-radius: 50%;
+}
+} */
+/* div{
+    width: 190px;
+    height: 210px;
+    background:url(https://art.pixilart.com/c7f297523ce57fc.png);
+    animation: rotate 666ms steps(6) infinite;
+}
+@keyframes rotate{
+    100%{
+        background-position: 1200px 0;
+    }
+} */
+/* 
+ div{
+    width: 100px;
+    height: 100px;
+    position: relative;
+    animation: translate 3s infinite;
+    background-color: rgb(129, 232, 158);
+    animation-fill-mode: forwards;
+ }
+ div:hover{
+    animation:translate 6s;
+ }
+
+ button:active{
+    transform: scale(1.1);
+ }
+ @keyframes translate{
+    0%{
+        left:0%;
+    }
+    100%{
+        left:90%;
+    }
+ } */
+ /* button{
+    width: 200px;
+    height: 100px;
+    background-color: purple;
+    transition: all 3s;
+ }
+ button:hover{
+    background-color: cornflowerblue;
+  }  */
+
+ body{
+   background-image:url('op.jpg');
+   background-size: cover;
+}
+div{
+   position: absolute;
+   bottom: 60px;
+   left: -200px;
+   animation: drive 3s ease-in-out forwards;
+   width: 965px;
+   height: 430px;
+   background:url(https://i.pinimg.com/originals/c8/51/8d/c8518d908bc19560923754f9e78e68bc.png);
+}
+@keyframes drive {
+    0% {
+      left: -200px;
+      transform: scale(1);
+   }
+   20% {
+      transform: scale(0.95); 
+   }
+   40% {
+      transform: scale(1);
+   }
+   60% {
+      transform: scale(0.97); 
+   }
+   80% {
+      transform: scale(1);
+   }
+   100% {
+      left: calc(100% - 250px);
+      transform: scale(1);
+   }
+}
+div:hover{
+   animation: jump 0.5s ease-in-out infinite;
+}
+@keyframes jump {
+   0% { transform: scale(0); }
+   50% { transform: scale(0.75); }
+   100% { transform: scale(1); }
+}
